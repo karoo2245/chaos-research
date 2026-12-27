@@ -1,0 +1,89 @@
+
+=== chaos.py ===
+
+=== bifurcation.py ===
+
+=== pendulum.py ===
+
+=== energy.py ===
+Initial energy: 7.280917063442003 J
+Maximum energy error: 6.686389664167791e-08 J
+
+=== experiment.py ===
+
+=== lyapunov.py ===
+Lyapunov exponent at r=4: 0.6925348258356304
+Theoretical value: 0.6931471805599453
+
+=== prediction.py ===
+Initial error: 1e-03 | Observed: 8 | Predicted: 6.64
+Initial error: 1e-06 | Observed: 22 | Predicted: 16.61
+Initial error: 1e-09 | Observed: 27 | Predicted: 26.58
+Initial error: 1e-12 | Observed: 37 | Predicted: 36.54
+
+=== three_body.py ===
+
+=== gravity_chaos.py ===
+Initial separation: 9.999999999998899e-05
+Final separation: 0.027371292266663943
+Maximum separation: 0.02803605052950895
+
+=== convergence.py ===
+Tolerance: 1e-04 | Energy error: 5.146913e-01 J
+Tolerance: 1e-06 | Energy error: 1.326478e-03 J
+Tolerance: 1e-08 | Energy error: 4.966434e-06 J
+Tolerance: 1e-10 | Energy error: 6.686390e-08 J
+Tolerance: 1e-12 | Energy error: 6.505649e-10 J
+
+=== ensemble.py ===
+Error 1e-03: crossed 10000/10000, mean=7.40, median=7.00, p5=6.00, p95=9.00
+Error 1e-06: crossed 10000/10000, mean=17.38, median=17.00, p5=16.00, p95=19.00
+Error 1e-09: crossed 10000/10000, mean=27.34, median=27.00, p5=26.00, p95=29.00
+Error 1e-12: crossed 10000/10000, mean=37.32, median=37.00, p5=36.00, p95=39.00
+
+=== parameter_sweep.py ===
+r=3.2 | Lyapunov=-0.91629
+Error 1e-03 | Crossed 0.0% | Median nan | Predicted nan
+Error 1e-06 | Crossed 0.0% | Median nan | Predicted nan
+Error 1e-09 | Crossed 0.0% | Median nan | Predicted nan
+Error 1e-12 | Crossed 0.0% | Median nan | Predicted nan
+r=3.5 | Lyapunov=-0.87251
+Error 1e-03 | Crossed 0.0% | Median nan | Predicted nan
+Error 1e-06 | Crossed 0.0% | Median nan | Predicted nan
+Error 1e-09 | Crossed 0.0% | Median nan | Predicted nan
+Error 1e-12 | Crossed 0.0% | Median nan | Predicted nan
+r=3.6 | Lyapunov=0.18347
+Error 1e-03 | Crossed 100.0% | Median 23 | Predicted 25.10
+Error 1e-06 | Crossed 100.0% | Median 61 | Predicted 62.75
+Error 1e-09 | Crossed 100.0% | Median 98 | Predicted 100.40
+Error 1e-12 | Crossed 100.0% | Median 136 | Predicted 138.05
+r=3.7 | Lyapunov=0.35491
+Error 1e-03 | Crossed 100.0% | Median 12 | Predicted 12.98
+Error 1e-06 | Crossed 100.0% | Median 31 | Predicted 32.44
+Error 1e-09 | Crossed 100.0% | Median 50 | Predicted 51.90
+Error 1e-12 | Crossed 100.0% | Median 70 | Predicted 71.37
+r=3.83 | Lyapunov=-0.36964
+Error 1e-03 | Crossed 0.0% | Median nan | Predicted nan
+Error 1e-06 | Crossed 0.0% | Median nan | Predicted nan
+Error 1e-09 | Crossed 0.0% | Median nan | Predicted nan
+Error 1e-12 | Crossed 0.0% | Median nan | Predicted nan
+r=3.9 | Lyapunov=0.49608
+Error 1e-03 | Crossed 100.0% | Median 9 | Predicted 9.28
+Error 1e-06 | Crossed 100.0% | Median 22 | Predicted 23.21
+Error 1e-09 | Crossed 100.0% | Median 36 | Predicted 37.13
+Error 1e-12 | Crossed 100.0% | Median 50 | Predicted 51.06
+r=4.0 | Lyapunov=0.69319
+Error 1e-03 | Crossed 100.0% | Median 7 | Predicted 6.64
+Error 1e-06 | Crossed 100.0% | Median 17 | Predicted 16.61
+Error 1e-09 | Crossed 100.0% | Median 27 | Predicted 26.57
+Error 1e-12 | Crossed 100.0% | Median 37 | Predicted 36.54
+MAE (finite positive-λ groups): 1.20618842553892
+
+All 12 experiments completed.
+test_ensemble (test_results.ResultsTest.test_ensemble) ... ok
+test_parameter_sweep (test_results.ResultsTest.test_parameter_sweep) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.017s
+
+OK
